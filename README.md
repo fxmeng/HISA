@@ -46,6 +46,10 @@ python -m sglang.launch_server \
   --json-model-override-args '{"use_hisa": true, "hisa_k_block_size": 128, "hisa_block_topk": 64}'
 ```
 
+## OpenPWS
+
+[OpenPWS](OpenPWS/) reproduces the phase-sensitivity experiments from *Periodic Weak Spots*. The [GLM-5.3-Flash extension](OpenPWS/extension/README.md) compares HISA, DSA and block indexing.
+
 ## Authors
 
 Yufei Xu, Fanxu Meng, Fan Jiang, Yuxuan Wang, Ruijie Zhou, Zhaohui Wang, Jiexi Wu, Zhixin Pan, Xiaojuan Tang, Wenjie Pei, Tongxuan Liu, Di Yin, Xing Sun, Muhan Zhang
